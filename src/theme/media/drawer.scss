@@ -1,0 +1,12 @@
+@import './index.scss';
+
+/* 页面宽度小于800px
+------------------------------- */
+@media screen and (max-width: 950px) {
+	.el-drawer.rtl {
+		width: 90% !important;
+	}
+    .el-drawer.rtl.is-fullscreen {
+		width: 100% !important;
+	}
+}
